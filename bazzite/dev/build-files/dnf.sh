@@ -49,6 +49,7 @@ dnf5 -y install \
   miller \
   mise \
   moreutils \
+  ncdu \
   nerd-fonts \
   netcat \
   nethogs \

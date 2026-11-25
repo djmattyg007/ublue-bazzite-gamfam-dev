@@ -33,6 +33,7 @@ dnf5 -y install \
   mame-tools \
   micro \
   mise \
+  ncdu \
   nerd-fonts \
   nethogs \
   pandoc \
