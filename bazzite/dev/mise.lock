@@ -69,25 +69,25 @@ url = "https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0
 url_api = "https://api.github.com/repos/rclone/rclone/releases/assets/717751926"
 
 [[tools.regctl]]
-version = "0.11.7"
+version = "0.12.0"
 backend = "aqua:regclient/regclient/regctl"
-specifiers = ["0.11.7"]
+specifiers = ["0.12.0"]
 
 [tools.regctl."platforms.linux-x64"]
-checksum = "sha256:3737fbbdd791e04e7a831640b681f3397a376498e80e2ad9b1b2d27296f239bc"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897960"
+checksum = "sha256:5d29de7d03b04b50e03d7504bf57430d0d0cb434ffa126989b09960f1b0180e4"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-linux-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/829311633"
 provenance = "cosign"
 
 [[tools.regsync]]
-version = "0.11.7"
+version = "0.12.0"
 backend = "aqua:regclient/regclient/regsync"
-specifiers = ["0.11.7"]
+specifiers = ["0.12.0"]
 
 [tools.regsync."platforms.linux-x64"]
-checksum = "sha256:89aab06086fc42db0547e8d314d4e0e5646b1ffc6e499b76b3869c3addbb8736"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regsync-linux-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897893"
+checksum = "sha256:e25a63258f807a492fb4f49403b4ebc29b158b6d7b6ce412f6ec1640db85fe86"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.0/regsync-linux-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/829311575"
 provenance = "cosign"
 
 [[tools.restic]]
@@ -102,14 +102,15 @@ url = "https://github.com/restic/restic/releases/download/v0.20.0/restic_0.20.0_
 url_api = "https://api.github.com/repos/restic/restic/releases/assets/767546139"
 
 [[tools.shfmt]]
-version = "3.14.1"
+version = "3.15.0"
 backend = "aqua:mvdan/sh"
-specifiers = ["3.14.1"]
+specifiers = ["3.15.0"]
 
 [tools.shfmt."platforms.linux-x64"]
-checksum = "sha256:76e77641faa025814b77f153b29796b8e6fa2fca03e0c76a691608b86c7ea7bf"
-url = "https://github.com/mvdan/sh/releases/download/v3.14.1/shfmt_v3.14.1_linux_amd64"
-url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/547320883"
+checksum = "sha256:f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41"
+checksum_source = "mise-versions"
+url = "https://github.com/mvdan/sh/releases/download/v3.15.0/shfmt_v3.15.0_linux_amd64"
+url_api = "https://api.github.com/repos/mvdan/sh/releases/assets/817762022"
 
 [[tools.tealdeer]]
 version = "1.9.1"
@@ -122,12 +123,12 @@ url = "https://github.com/tealdeer-rs/tealdeer/releases/download/v1.9.1/tealdeer
 url_api = "https://api.github.com/repos/tealdeer-rs/tealdeer/releases/assets/673323057"
 
 [[tools.usage]]
-version = "7.4.1"
+version = "7.5.0"
 backend = "packslip:github.com/jdx/usage"
-specifiers = ["7.4.1"]
+specifiers = ["7.5.0"]
 
 [tools.usage."platforms.linux-x64"]
-checksum = "sha256:4d21ce353b671d4aa4bbf4bb2719ae15c9a82d6d2268516d24f7eb5dd061533d"
-url = "https://github.com/jdx/usage/releases/download/v7.4.1/usage-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:b9968b6f7d94d5eae0541fba65f1eb5b7c01ba5c47b04654b4e1edcc73611cde"
+url = "https://github.com/jdx/usage/releases/download/v7.5.0/usage-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099" }
