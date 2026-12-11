@@ -1,6 +1,6 @@
 [tools]
-rclone = "1.76.0"
-usage = "7.5.0"
+rclone = "1.76.1"
+usage = "7.6.0"
 
 [tools."github:marcusbuffett/pipe-rename"]
 version = "1.6.7"
