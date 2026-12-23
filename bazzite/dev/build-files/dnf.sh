@@ -28,6 +28,8 @@ dnf5 -y install \
   cascadia-code-nf-fonts \
   cascadia-mono-nf-fonts \
   copyparty \
+  copyparty-partyfuse \
+  copyparty-u2c \
   dfc \
   dos2unix \
   exiv2 \
