@@ -59,6 +59,7 @@ RUN echo 'import "/usr/share/gamfam/just/gamfam.just"' >> /usr/share/ublue-os/ju
 
 COPY cosign.pub /etc/pki/containers/gamfam.pub
 COPY bazzite/media/info.json /usr/share/gamfam/info.json
+COPY bazzite/media/build-files/flatpaks.txt /usr/share/gamfam/flatpaks.txt
 
 ### LINTING
 ## Verify final image and contents are correct.

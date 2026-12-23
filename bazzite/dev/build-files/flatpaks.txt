@@ -1,11 +1,14 @@
 com.bitwarden.desktop
 com.discordapp.Discord
+com.github.Alcaro.Flips
 com.github.k4zmu2a.spacecadetpinball
 com.ktechpit.colorsmith
 com.moonlight_stream.Moonlight
 com.poweriso.PowerISO
 com.spotify.Client
 com.steamgriddb.SGDBoop
+com.xnview.XnViewMP
+io.github.cboxdoerfer.FSearch
 io.github.Qalculate.qalculate-qt
 io.github.ungoogled_software.ungoogled_chromium
 io.missioncenter.MissionCenter
@@ -17,10 +20,11 @@ org.kde.filelight
 org.kde.kamoso
 org.kde.kdenlive
 org.kde.kleopatra
+org.kde.kolourpaint
+org.kde.konversation
 org.kde.krita
 org.libreoffice.LibreOffice
 org.localsend.localsend_app
-org.prismlauncher.PrismLauncher
 org.qbittorrent.qBittorrent
 org.signal.Signal
 org.telegram.desktop
