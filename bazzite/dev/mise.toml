@@ -11,7 +11,7 @@ regsync = "0.12.0"
 restic = "0.20.0"
 shfmt = "3.15.0"
 tealdeer = "1.9.1"
-usage = "7.6.1"
+usage = "7.7.0"
 
 [tools."github:marcusbuffett/pipe-rename"]
 version = "1.6.7"
