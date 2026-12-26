@@ -70,25 +70,25 @@ url = "https://github.com/rclone/rclone/releases/download/v1.76.1/rclone-v1.76.1
 url_api = "https://api.github.com/repos/rclone/rclone/releases/assets/857070882"
 
 [[tools.regctl]]
-version = "0.12.0"
+version = "0.12.1"
 backend = "aqua:regclient/regclient/regctl"
-specifiers = ["0.12.0"]
+specifiers = ["0.12.1"]
 
 [tools.regctl."platforms.linux-x64"]
-checksum = "sha256:5d29de7d03b04b50e03d7504bf57430d0d0cb434ffa126989b09960f1b0180e4"
-url = "https://github.com/regclient/regclient/releases/download/v0.12.0/regctl-linux-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/829311633"
+checksum = "sha256:8dce4cda2c628b0eda89665f7dbaf7fbbeeef0a9cd4b248a31d310ecad447fe6"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700551"
 provenance = "cosign"
 
 [[tools.regsync]]
-version = "0.12.0"
+version = "0.12.1"
 backend = "aqua:regclient/regclient/regsync"
-specifiers = ["0.12.0"]
+specifiers = ["0.12.1"]
 
 [tools.regsync."platforms.linux-x64"]
-checksum = "sha256:e25a63258f807a492fb4f49403b4ebc29b158b6d7b6ce412f6ec1640db85fe86"
-url = "https://github.com/regclient/regclient/releases/download/v0.12.0/regsync-linux-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/829311575"
+checksum = "sha256:7bc75eb7923bdad443b861c0026c947627589f17454d48cfd2030fd4e9f483b8"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regsync-linux-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700980"
 provenance = "cosign"
 
 [[tools.restic]]
